@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/context-engine/assets/hero.svg" alt="Context Engine — Governed context with durable provenance." width="100%" />
+<img src="assets/hero.svg" alt="Context Engine — Governed context with durable provenance." width="100%" />
 
 [EA Agentic Platform](https://github.com/EA-Agentic/platform) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing-and-collaboration)
 
@@ -24,7 +24,7 @@ Fragmented systems can obscure ownership, provenance, lifecycle and authority. N
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/context-engine/assets/architecture.svg" alt="Context Engine conceptual architecture" width="100%" />
+<img src="assets/architecture.svg" alt="Context Engine conceptual architecture" width="100%" />
 
 No duplicate memory ledger or second executor. Memory cannot grant tool access, budget, or action authority; context assembly is an authorized data operation. Reauthorize at retrieval and consumption, tenant/scope/retention filters, no cross-scope caches, tainted content remains data; enforce erasure across projections/backups.
 
