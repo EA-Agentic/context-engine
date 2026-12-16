@@ -16,7 +16,7 @@ The proposed service would check access before returning an excerpt and attach a
 
 ## Architecture
 
-<img src="assets/map.svg" alt="Context query · Within scope · Source · Revision + rights · Index · Find candidates · Access check · Still permitted? · Manifest · Cited excerpts" width="100%" />
+<img src="assets/map.svg" alt="The proposed engine finds candidates, checks access and returns cited text. The application rechecks access before display." width="100%" />
 
 ### What makes an excerpt usable?
 
@@ -59,4 +59,4 @@ Share a synthetic retrieval case with the passages you expect to be included and
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/context-engine/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/context-engine).
+Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/context-engine).
