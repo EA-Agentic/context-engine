@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" alt="Context Engine — Retrieve context with provenance." width="100%" />
 
-[EA Agentic](https://github.com/EA-Agentic) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing)
+[EA Agentic](https://github.com/EA-Agentic) · [Start here](#start-here) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing)
 
 </div>
 
@@ -11,6 +11,10 @@
 **Retrieve context with provenance.** Scoped memory, retrieval and context lifecycle. Part of the EA Agentic ecosystem.
 
 > **Status: future product concept.** This repository documents the intended product. It has no installable runtime, published release or verified integration. Current Company capabilities belong to the canonical native application.
+
+## Start here
+
+Start with the [native Memory program](https://github.com/EA-Agentic/company/blob/develop/docs/plan/memory/README.md) and [architecture atlas](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/branding/ATLAS.md). Propose a scoped retrieval, provenance, deletion or consumer-contract fixture. Native Memory qualification precedes extraction.
 
 ## Problem and direction
 
@@ -62,4 +66,4 @@ No sponsor, funding, partnership or production readiness is asserted. This repos
 
 ---
 
-Canonical documentation source: [f153f3da1db7](https://github.com/EA-Agentic/company/tree/f153f3da1db71797e6837d118899dcd8e4087f3d/docs/plan/ecosystem/readmes/context-engine).
+Canonical documentation source: [451bb4567b18](https://github.com/EA-Agentic/company/tree/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/context-engine).
