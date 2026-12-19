@@ -34,7 +34,7 @@ Index two synthetic revisions, revoke one and query again. Export, restore and r
 
 ## Roadmap
 
-<img src="assets/plan.svg" alt="01 — Validate native memory, 02 — Test export and retrieval, 03 — Prove erasure and recovery" width="100%" />
+<img src="assets/plan.svg" alt="01 — Check native memory — Trace an excerpt to its source. 02 — Export and retrieve — Preserve citations across imports. 03 — Test deletion and restore — Keep erased records out of search." width="100%" />
 
 [Full plan and acceptance criteria](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md) · Stages depend on verification. Release dates are open.
 
@@ -59,4 +59,4 @@ Share a synthetic retrieval case with the passages you expect to be included and
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/context-engine/README.md)
 
-Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/context-engine).
+Canonical documentation source: [45978ce95293](https://github.com/EA-Agentic/company/tree/45978ce952933130f5965ee01f01c8b5adddf3ba/docs/plan/ecosystem/readmes/context-engine).
